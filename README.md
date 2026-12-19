@@ -15,7 +15,7 @@
 
 Bakery 404 is an experimental baking laboratory where recipes are developed like software: **prototype, test, measure, document, patch, repeat**.
 
-Pekařství 404 je experimentální laboratoř, kde mají koláče verze, neúspěchy jsou incidenty a každé pečení přináší nové poznatky. Výzkum je skutečný. Firemní administrativa to bere smrtelně vážně.
+Pekárna 404 je experimentální laboratoř, kde mají koláče verze, neúspěchy jsou incidenty a každé pečení přináší nové poznatky. Výzkum je skutečný. Firemní administrativa to bere smrtelně vážně.
 
 There was a time **before Bakery 404**. The air fryer was already there.
 
